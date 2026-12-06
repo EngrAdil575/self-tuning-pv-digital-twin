@@ -1,0 +1,36 @@
+\begin{table*}[!t]
+\caption{Ablation of the twin under sensor faults and noise on the 38 systems with online weather: median hourly nRMSE (\% of nameplate) on the test period; last column: monthly energy nMAE (\%) with a healthy sensor. Every configuration except the first two rows is self-tuned; the clean-trained learner is the twin's Extra Trees. Australia: live reference (previous-day NWP run); Hong Kong: NASA POWER. Recalibration rule selected on validation (Supplementary Table~S6). NI: noise injection. $^*$Raw-sensor models cover only the hours with a reading; the twin covers all hours. Bold: lowest per column and site.}
+\label{tab:robust}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccccccccccccc}
+\toprule
+ & \multicolumn{6}{c}{Slow, multiplicative errors} & \multicolumn{4}{c}{Hour-to-hour errors} & \multicolumn{2}{c}{Other} & \multicolumn{4}{c}{Noise (SNR)} & Monthly \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-11}\cmidrule(lr){12-13}\cmidrule(lr){14-17}\cmidrule(lr){18-18}
+Configuration & Clean & $-15$\% & $+10$\% & Drift & Soiling & Cosine & Spikes & Frozen & Gaps$^*$ & Drop-outs$^*$ & Shading & Clock & 10 dB & 5 dB & 2 dB & 2 dB AR & clean \\
+\midrule
+\multicolumn{18}{l}{\textit{Australia (5), live NWP reference}}\\
+Physics + scale (no training, static) & 4.1 & 7.4 & 8.0 & 6.6 & 3.9 & 6.0 & 5.9 & 6.6 & 4.1 & 4.0 & 8.9 & 14.0 & 14.8 & 21.9 & 26.8 & 27.2 & 4.79 \\
+Extra Trees, raw sensor (static) & 1.5 & 7.3 & 5.0 & 3.9 & 2.2 & 2.8 & 4.2 & 4.7 & 1.5 & 1.5 & 8.3 & 14.0 & 13.7 & 20.5 & 25.0 & 25.9 & 1.03 \\
+Extra Trees, raw sensor & \textbf{1.3} & 2.3 & \textbf{1.6} & \textbf{1.5} & \textbf{2.1} & \textbf{1.7} & 4.0 & 4.6 & \textbf{1.3} & \textbf{1.3} & 8.5 & 13.8 & 13.7 & 20.4 & 24.6 & 24.2 & 0.31 \\
+\quad + repair & \textbf{1.4} & 2.3 & 2.6 & 2.0 & \textbf{2.1} & \textbf{1.8} & \textbf{2.0} & \textbf{3.2} & 4.1 & 2.7 & 8.5 & 13.3 & 13.1 & 18.9 & 22.8 & 21.2 & 0.31 \\
+\quad + recalibration & 1.9 & \textbf{2.0} & 2.3 & 2.1 & 2.5 & 2.1 & 2.2 & 3.4 & 4.2 & 2.9 & 8.5 & 13.2 & 12.8 & 18.1 & 21.7 & 20.2 & 1.00 \\
+\quad + fusion & 2.7 & 2.7 & 3.0 & 2.8 & 3.1 & 2.8 & 2.9 & 3.8 & 4.4 & 3.4 & 8.2 & 12.4 & 12.2 & 14.3 & 13.4 & 14.7 & 1.15 \\
+\quad + switching = full twin & 2.7 & 2.7 & 3.0 & 2.8 & 3.1 & 2.8 & 2.9 & 3.8 & 4.4 & 3.4 & 8.3 & 12.4 & 12.2 & 14.4 & 13.3 & 14.7 & 1.15 \\
+LightGBM + online features, NI & 4.4 & 5.0 & 4.8 & 4.7 & 4.5 & 4.5 & 4.6 & 4.8 & 7.9 & 5.9 & \textbf{5.4} & \textbf{7.3} & \textbf{7.1} & \textbf{9.0} & \textbf{10.1} & \textbf{10.1} & 0.90 \\
+Full twin, NASA POWER reference (archive) & 1.8 & 2.1 & 2.3 & 2.1 & 2.4 & 2.0 & 2.1 & 2.7 & 3.1 & 2.4 & 7.3 & 10.2 & 9.9 & 8.2 & 6.7 & 8.2 & 0.74 \\
+\midrule
+\multicolumn{18}{l}{\textit{Hong Kong (33), NASA POWER reference}}\\
+Physics + scale (no training, static) & 8.1 & 7.3 & 10.6 & 9.2 & 7.6 & 8.9 & 9.8 & 10.5 & 8.0 & 8.2 & 11.6 & 16.5 & 16.0 & 23.2 & 28.6 & 28.4 & 12.15 \\
+Extra Trees, raw sensor (static) & 5.4 & 6.3 & 7.2 & 6.1 & 5.5 & 5.9 & 7.6 & 8.1 & 5.4 & 5.5 & 9.5 & 12.0 & 12.8 & 18.9 & 22.9 & 23.8 & 4.53 \\
+Extra Trees, raw sensor & \textbf{5.1} & \textbf{5.2} & \textbf{5.1} & \textbf{5.1} & \textbf{5.2} & \textbf{5.1} & 6.8 & 7.4 & \textbf{5.0} & \textbf{5.1} & 9.6 & 11.5 & 11.9 & 16.6 & 20.1 & 20.6 & 1.29 \\
+\quad + repair & \textbf{5.1} & \textbf{5.2} & \textbf{5.1} & \textbf{5.1} & \textbf{5.2} & \textbf{5.1} & 5.9 & \textbf{6.3} & 6.7 & 5.9 & 9.6 & 11.5 & 11.9 & 16.3 & 19.9 & 19.0 & 1.29 \\
+\quad + recalibration & 5.2 & 5.4 & 5.2 & 5.2 & 5.4 & 5.3 & 5.9 & 6.4 & 6.7 & 6.0 & 9.6 & 11.5 & 11.8 & 16.4 & 19.8 & 18.9 & 1.76 \\
+\quad + fusion & 5.2 & 5.4 & 5.2 & 5.2 & 5.4 & 5.3 & 5.9 & 6.4 & 6.7 & 6.0 & 9.5 & 11.3 & 11.2 & 12.8 & 13.8 & 14.0 & 1.76 \\
+\quad + switching = full twin & 5.2 & 5.4 & 5.2 & 5.2 & 5.4 & 5.3 & \textbf{5.8} & 6.4 & 6.7 & 6.0 & 9.4 & 11.2 & 10.4 & 10.8 & \textbf{10.6} & 11.6 & 1.78 \\
+LightGBM + online features, NI & 6.1 & 6.3 & 6.4 & 6.2 & 6.1 & 6.1 & 6.2 & 6.7 & 8.7 & 7.7 & \textbf{7.7} & \textbf{9.2} & \textbf{8.6} & \textbf{10.1} & 10.9 & \textbf{10.8} & 1.24 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

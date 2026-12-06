@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Anonymized reproducibility repository for peer review. Author and venue metadata are intentionally omitted and will be added after review."
+title: "Self-Tuning Physics-Informed Digital Twin for Photovoltaic Power Prediction Under Sensor Faults"
+type: software
+authors:
+  - name: "Anonymous (omitted for peer review)"
+year: 2026
+license: MIT

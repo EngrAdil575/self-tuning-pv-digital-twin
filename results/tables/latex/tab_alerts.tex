@@ -1,0 +1,25 @@
+\begin{table}[!t]
+\caption{Power alerts on injected losses (all 67 systems, six onsets each): detection rate within 30 days and median delay (days) of the alert rule applied to the frozen model and, for comparison, to the self-tuned model; false alarms per month on the unfaulted test periods (median over systems).}
+\label{tab:alerts}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Frozen model} & \multicolumn{2}{c}{Self-tuned model} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Injected loss & detected & delay (d) & detected & delay (d) \\
+\midrule
+Step $-10$\% & 88\% & 1.0 & 84\% & 1.0 \\
+Step $-20$\% & 94\% & 0.0 & 91\% & 0.0 \\
+Step $-30$\% & 95\% & 0.0 & 94\% & 0.0 \\
+Step $-50$\% & 98\% & 0.0 & 95\% & 0.0 \\
+Ramp $-10$\% & 84\% & 2.0 & 80\% & 5.0 \\
+Ramp $-20$\% & 90\% & 2.0 & 83\% & 5.0 \\
+Ramp $-30$\% & 94\% & 2.0 & 86\% & 4.0 \\
+Ramp $-50$\% & 96\% & 2.0 & 93\% & 4.0 \\
+\midrule
+False alarms per month & \multicolumn{2}{c}{1.34} & \multicolumn{2}{c}{1.03} \\
+\bottomrule
+\end{tabular}
+\end{table}

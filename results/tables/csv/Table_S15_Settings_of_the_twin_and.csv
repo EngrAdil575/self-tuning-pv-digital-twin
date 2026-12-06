@@ -1,0 +1,10 @@
+Component,Settings
+Physics core,"Erbs decomposition, Hay–Davies transposition, Sandia cell temperature; L=0.14; wind 1m/s if missing"
+First-week scale λ,"median of y_t/yph_t over hours with k_t>0.5, _z<70° and yph_t>0.1"
+Learned correction,"selected: physics-residual Extra Trees (300 trees, min.\ 3 samples per leaf, 70% of features per split); candidates: physics-residual LightGBM (600 trees, learning rate 0.04), CatBoost (800 iterations, depth 6), XGBoost (600 trees, depth 6); physics-only hybrid and black box (LightGBM, 400 trees, learning rate 0.05, 31 leaves); MLP (128–64); mean and stacked ensemble (non-negative least-squares weights fitted on held-out predictions); noise-robust ensemble: LightGBM and MLP with online features and noise injection"
+Self-tuning,"energy ratio over the past 7 d (prediction >10% of nameplate), limited to 0.7–1.3"
+Prediction intervals,"quantiles of relative residuals over the trailing 14 d; adaptive conformal update of the level, η=0.005"
+Baselines,"XGBoost (400 trees, depth 6); random forest (150 trees); MLP (64–32, early stopping); sequence models: 6-h window, 64 units, AdamW, early stopping, learning-rate decay"
+Noise injection,"one noisy copy of every training row, SNR uniform in 2–20 dB"
+Sensor-health layer,"reference: live NWP (previous-day run) or NASA POWER; δ=5%; rescaling on every excursion (n_r=14 d) or with persistence (5 d out of band to start, 5 d within δ/2 to stop; n_r\14,28\ d), or repair only; fusion window 7 d; spike: >1.25× and >200W/m2 above clear sky; frozen: zero variance over 3 h; τ selected on validation"
+Forecasting,"per horizon: Extra Trees (twin); LightGBM, CatBoost, MLP and their stack for comparison; transformer: 24-h window, 2 layers, 64 units; NWP: previous runs, day -1 (1, 6 h) and day -2 (24 h)"

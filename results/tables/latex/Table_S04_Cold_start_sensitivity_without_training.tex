@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\caption{Cold-start sensitivity without training data: physics core with the first-week scale $\lambda$, static / with hourly self-tuning started at the beginning of the test period. Median over systems of the hourly nRMSE (\% of nameplate) and the monthly energy nMAE (\% of the mean monthly energy). Tilt and azimuth rows: fixed systems only (Australia: four arrays without the tracker), so their medians are taken over a different set than the reference row; the main text uses paired differences. Most Hong Kong roofs are nearly flat, so an azimuth error has no effect there. Start month: range over the twelve possible start months of the median.}
+\label{tab:s4}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Australia (5)} & \multicolumn{2}{c}{Hong Kong (33)} & \multicolumn{2}{c}{Brazil (29)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Case & hourly & monthly & hourly & monthly & hourly & monthly \\
+\midrule
+Reference (correct metadata, first week of training year) & 4.1 / 3.2 & 4.79 / 0.46 & 7.6 / 6.0 & 12.15 / 1.14 & 11.6 / 8.3 & 10.47 / 0.78 \\
+Tilt $-10^\circ$ (fixed systems) & 4.0 / 3.1 & 4.75 / 0.50 & 7.3 / 6.0 & 9.73 / 0.94 & 10.9 / 7.5 & 9.63 / 0.55 \\
+Tilt $+10^\circ$ & 8.1 / 3.4 & 11.56 / 0.58 & 8.3 / 6.1 & 13.94 / 1.35 & 12.6 / 8.3 & 12.46 / 0.93 \\
+Azimuth $-10^\circ$ & 3.9 / 3.0 & 4.36 / 0.43 & 7.6 / 6.0 & 12.15 / 1.14 & 12.2 / 8.9 & 9.70 / 0.79 \\
+Azimuth $+10^\circ$ & 4.8 / 4.4 & 3.17 / 0.42 & 7.6 / 6.0 & 12.15 / 1.14 & 11.2 / 7.8 & 10.73 / 0.67 \\
+Scale $-10$\% (e.g.\ wrong nameplate, no first-week scale) & 5.5 / 3.2 & 7.58 / 0.53 & 7.2 / 6.0 & 8.08 / 1.18 & 10.4 / 8.5 & 8.76 / 0.86 \\
+Scale $+10$\% & 8.3 / 3.2 & 15.12 / 0.44 & 10.1 / 6.1 & 23.37 / 1.27 & 15.5 / 8.4 & 16.75 / 0.73 \\
+Sun position at interval start ($-30$ min) & 3.9 / 2.9 & 4.31 / 0.31 & 7.9 / 6.2 & 12.95 / 1.10 & 12.9 / 8.5 & 10.31 / 0.82 \\
+Sun position at interval end ($+30$ min) & 4.3 / 3.5 & 3.92 / 0.50 & 7.6 / 6.2 & 10.44 / 0.97 & 14.5 / 8.6 & 11.52 / 0.70 \\
+Start month (12 cases), range of medians & 3.6--4.9 / 3.2--3.2 & 2.9--7.4 / 0.46--0.51 & 6.7--7.3 / 5.6--6.0 & 6.6--10.2 / 1.17--1.34 & 10.5--13.5 / 8.3--9.4 & 5.3--13.4 / 0.59--0.98 \\
+\bottomrule\end{tabular}}\end{table}

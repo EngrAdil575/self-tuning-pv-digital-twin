@@ -1,0 +1,14 @@
+pvlib
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+catboost
+xgboost
+tensorflow
+matplotlib
+openpyxl
+
+# Written for Google Colab. The pipeline also installs what it needs at run time.
+# Versions are left unpinned to match the Colab environment.

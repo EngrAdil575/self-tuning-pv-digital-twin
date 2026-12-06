@@ -1,0 +1,81 @@
+Comparison,Family,n (better),p,p_Holm
+"Self-tuned vs static Extra Trees, hourly nRMSE, Australia",RQ1 self-tuning,5 (5),–,–
+"Self-tuned vs static Extra Trees, hourly nRMSE, Hong Kong",RQ1 self-tuning,33 (32),7e-10,2.1e-09
+"Self-tuned vs static Extra Trees, hourly nRMSE, Brazil",RQ1 self-tuning,29 (29),3.7e-09,7.5e-09
+"Self-tuned vs static Extra Trees, monthly nMAE, Australia",RQ1 self-tuning,5 (5),–,–
+"Self-tuned vs static Extra Trees, monthly nMAE, Hong Kong",RQ1 self-tuning,33 (33),2.3e-10,9.3e-10
+"Self-tuned vs static Extra Trees, monthly nMAE, Brazil",RQ1 self-tuning,29 (29),3.7e-09,7.5e-09
+"Extra Trees vs stacked ensemble (self-tuned), validation nRMSE, Australia",RQ1 model choice,5 (3),–,–
+"Extra Trees vs stacked ensemble (self-tuned), validation nRMSE, Hong Kong",RQ1 model choice,33 (23),0.0014,0.0042
+"Extra Trees vs stacked ensemble (self-tuned), validation nRMSE, Brazil",RQ1 model choice,29 (9),0.048,0.095
+"Extra Trees vs stacked ensemble (self-tuned), test nRMSE, Australia",RQ1 model choice,5 (2),–,–
+"Extra Trees vs stacked ensemble (self-tuned), test nRMSE, Hong Kong",RQ1 model choice,33 (6),0.00024,0.00098
+"Extra Trees vs stacked ensemble (self-tuned), test nRMSE, Brazil",RQ1 model choice,29 (9),0.088,0.095
+"Full twin vs raw sensor (self-tuned), healthy sensor, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs LightGBM + online features (NI), healthy sensor, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), -15% offset, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs LightGBM + online features (NI), -15% offset, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), +10% offset, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs LightGBM + online features (NI), +10% offset, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), drift, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs LightGBM + online features (NI), drift, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), spikes, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs LightGBM + online features (NI), spikes, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), frozen readings, Australia",RQ3 Australia,5 (4),–,–
+"Full twin vs LightGBM + online features (NI), frozen readings, Australia",RQ3 Australia,5 (4),–,–
+"Full twin vs raw sensor (self-tuned), gaps, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs LightGBM + online features (NI), gaps, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), soiling, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs LightGBM + online features (NI), soiling, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), sensor shading, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs LightGBM + online features (NI), sensor shading, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs raw sensor (self-tuned), cosine error, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs LightGBM + online features (NI), cosine error, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), clock 1 h late, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs LightGBM + online features (NI), clock 1 h late, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs raw sensor (self-tuned), dropouts, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs LightGBM + online features (NI), dropouts, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs raw sensor (self-tuned), noise 10 dB, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs LightGBM + online features (NI), noise 10 dB, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs raw sensor (self-tuned), noise 5 dB, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs LightGBM + online features (NI), noise 5 dB, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs raw sensor (self-tuned), noise 2 dB, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs LightGBM + online features (NI), noise 2 dB, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs raw sensor (self-tuned), noise 2 dB, correlated, Australia",RQ3 Australia,5 (5),–,–
+"Full twin vs LightGBM + online features (NI), noise 2 dB, correlated, Australia",RQ3 Australia,5 (0),–,–
+"Full twin vs raw sensor (self-tuned), healthy sensor, Hong Kong",RQ3 Hong Kong,33 (1),7.5e-07,6.7e-06
+"Full twin vs LightGBM + online features (NI), healthy sensor, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), -15% offset, Hong Kong",RQ3 Hong Kong,33 (2),1.2e-09,1.6e-08
+"Full twin vs LightGBM + online features (NI), -15% offset, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), +10% offset, Hong Kong",RQ3 Hong Kong,33 (9),0.01,0.031
+"Full twin vs LightGBM + online features (NI), +10% offset, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), drift, Hong Kong",RQ3 Hong Kong,33 (5),9.1e-06,4.5e-05
+"Full twin vs LightGBM + online features (NI), drift, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), spikes, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs LightGBM + online features (NI), spikes, Hong Kong",RQ3 Hong Kong,33 (30),4.4e-09,5.8e-08
+"Full twin vs raw sensor (self-tuned), frozen readings, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs LightGBM + online features (NI), frozen readings, Hong Kong",RQ3 Hong Kong,33 (21),0.014,0.031
+"Full twin vs raw sensor (self-tuned), gaps, Hong Kong",RQ3 Hong Kong,33 (1),2.1e-07,2.1e-06
+"Full twin vs LightGBM + online features (NI), gaps, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), soiling, Hong Kong",RQ3 Hong Kong,33 (1),7.5e-07,6.7e-06
+"Full twin vs LightGBM + online features (NI), soiling, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), sensor shading, Hong Kong",RQ3 Hong Kong,33 (27),1.8e-05,7.2e-05
+"Full twin vs LightGBM + online features (NI), sensor shading, Hong Kong",RQ3 Hong Kong,33 (0),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), cosine error, Hong Kong",RQ3 Hong Kong,33 (3),3e-06,1.8e-05
+"Full twin vs LightGBM + online features (NI), cosine error, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), clock 1 h late, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs LightGBM + online features (NI), clock 1 h late, Hong Kong",RQ3 Hong Kong,33 (1),4.7e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), dropouts, Hong Kong",RQ3 Hong Kong,33 (1),7.5e-07,6.7e-06
+"Full twin vs LightGBM + online features (NI), dropouts, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), noise 10 dB, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs LightGBM + online features (NI), noise 10 dB, Hong Kong",RQ3 Hong Kong,33 (1),4.7e-10,7.5e-09
+"Full twin vs raw sensor (self-tuned), noise 5 dB, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs LightGBM + online features (NI), noise 5 dB, Hong Kong",RQ3 Hong Kong,33 (1),7.7e-09,9.2e-08
+"Full twin vs raw sensor (self-tuned), noise 2 dB, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs LightGBM + online features (NI), noise 2 dB, Hong Kong",RQ3 Hong Kong,33 (25),0.014,0.031
+"Full twin vs raw sensor (self-tuned), noise 2 dB, correlated, Hong Kong",RQ3 Hong Kong,33 (33),2.3e-10,7.5e-09
+"Full twin vs LightGBM + online features (NI), noise 2 dB, correlated, Hong Kong",RQ3 Hong Kong,33 (2),8.6e-08,9.5e-07
+"Static Extra Trees vs CNN-LSTM, clean data (25 systems)",RQ1 deep learning,25 (12),0.62,1
+"Static Extra Trees vs physics-informed transformer, clean data (25 systems)",RQ1 deep learning,25 (16),0.24,0.72
+"Static Extra Trees vs LSTM, clean data (25 systems)",RQ1 deep learning,25 (16),0.024,0.095
+"Static Extra Trees vs Transformer, clean data (25 systems)",RQ1 deep learning,25 (12),0.83,1

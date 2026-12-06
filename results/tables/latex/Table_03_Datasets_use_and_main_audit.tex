@@ -1,0 +1,18 @@
+\begin{table*}[!t]
+\caption{Datasets, use and main audit findings.}
+\label{tab:data}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{4.7cm}>{\raggedright\arraybackslash}p{5.9cm}}
+\toprule
+Dataset & Systems, period, use & Main audit findings \\
+\midrule
+DKASC~\cite{dkasc}, Alice Springs (hot desert) & 5 arrays (mono-Si dual-axis tracker, a-Si, CdTe, 2$\times$poly-Si); train 2024, test 2025; backtest 2015--2025; locked test Jan.--Feb.\ 2026 & Wind channels unusable; GHI spikes up to $6.6\times10^{5}$~W/m$^2$; pyranometer drift of $+0.3$ to $+0.5$\%/year; faulty station irradiance in mid-2016 \\
+HKUST~\cite{lin2025}, Hong Kong (humid subtropical, urban) & 33 of 60 rooftops; train May 2021--Apr.\ 2022, test May 2022--Jan.\ 2023 & Invalid metadata file; GHI 20--40\% below online data until Jan.\ 2023 \\
+BR-PVGen~\cite{dejesus2026}, Brazil (tropical, subtropical) & 29 of 51 plants (4--41 inverters each); train Mar.--Dec.\ 2024, test Jan.--Jun.\ 2025 & 13\% of weather missing; 15 plants without temperature; locations only by state \\
+Open-Meteo previous runs~\cite{openmeteoprev} & Archived NWP at DKASC, 2024--Feb.\ 2026; forecasting and live reference & ECMWF archive starts March 2024 \\
+Open-Meteo~\cite{openmeteo}, NASA POWER~\cite{nasapower} & Hourly weather at all sites except BR-PVGen & --- \\
+\bottomrule
+\end{tabular}
+\end{table*}

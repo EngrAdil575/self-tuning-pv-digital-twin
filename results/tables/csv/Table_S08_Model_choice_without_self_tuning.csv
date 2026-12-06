@@ -1,0 +1,10 @@
+Learner,Australia (5) val.,Australia (5) test,Hong Kong (33) val.,Hong Kong (33) test,Brazil (29) val.,Brazil (29) test
+Hybrid (physics features),1.99,1.84,6.33,6.90,6.79,9.22
+"Hybrid + time, LightGBM",1.53,1.62,5.67,5.77,6.49,9.11
+"Hybrid + time, CatBoost",1.32,1.53,5.93,5.74,6.54,8.80
+"Hybrid + time, XGBoost",1.41,1.56,5.84,5.77,6.39,8.40
+"Hybrid + time, Extra Trees (twin)",1.32,1.54,5.15,5.44,6.01,8.93
+"Black box, LightGBM",2.89,1.96,5.05,5.79,6.60,8.00
+MLP (physics + time),2.75,1.80,6.33,5.59,6.29,9.88
+Mean of the seven,1.35,1.54,5.34,5.52,6.16,8.19
+Stacked ensemble,1.38,1.51,5.14,5.42,6.12,8.48

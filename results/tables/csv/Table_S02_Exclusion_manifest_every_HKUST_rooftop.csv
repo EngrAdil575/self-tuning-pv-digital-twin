@@ -1,0 +1,50 @@
+Site,System,Corr. (training),Training hours,Reason
+HKUST,Library,–,0,mixed orientation; no data in training period; <2000 valid hours
+HKUST,SQ11,0.98,7266,mixed orientation
+HKUST,SQ12,0.94,8579,mixed orientation
+HKUST,SQ13,0.94,8548,mixed orientation
+HKUST,SQ14,0.94,8583,mixed orientation
+HKUST,SQ15,0.93,8580,mixed orientation
+HKUST,SQ18,–,0,no data in training period; <2000 valid hours
+HKUST,SQ19,0.94,8652,mixed orientation
+HKUST,SQ567_ Flexible_ PV,0.98,5314,mixed orientation; flexible modules
+HKUST,SQ8,0.93,8265,mixed orientation
+HKUST,SQ_ Apartment37_ 48_ Flexible_ PV,0.98,5972,mixed orientation; flexible modules
+HKUST,SQ_ Block_ P,–,0,no data in training period; <2000 valid hours
+HKUST,SQ_ Block_ Q,–,0,no data in training period; <2000 valid hours
+HKUST,SQ_ Block_ Q_ _ Phrase_ 2_,–,0,no data in training period; <2000 valid hours
+HKUST,S_ H_ Ho_ Sports_ Hall,0.79,4344,correlation <0.85 (training)
+HKUST,Shaw_ Auditorium,–,0,mixed orientation; no data in training period; <2000 valid hours
+HKUST,Tower_ A,0.99,886,<2000 valid hours
+HKUST,UG_ Hall4_ Flexible_ PV,0.65,4940,mixed orientation; flexible modules; correlation <0.85 (training)
+HKUST,UG_ Hall7_ Flexible_ PV,0.98,5304,mixed orientation; flexible modules
+HKUST,UG_ Hall8,–,0,no data in training period; <2000 valid hours
+HKUST,UG_ Hall9,–,0,no data in training period; <2000 valid hours
+HKUST,Zone_ D,0.99,2424,mixed orientation
+HKUST,Zone_ J1,0.99,1459,mixed orientation; <2000 valid hours
+HKUST,Zone_ J2,0.97,3892,mixed orientation
+HKUST,Zone_ L1_ _ Station_ 1_,0.93,8471,mixed orientation
+HKUST,Zone_ L1_ _ Station_ 2_,0.93,8465,mixed orientation
+HKUST,Zone_ L2,–,0,no data in training period; <2000 valid hours
+BR-PVGen,PS_ 005,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 012,0.95,229,<300 usable daylight hours in training or test
+BR-PVGen,PS_ 014,0.93,1478,<3000 valid hours
+BR-PVGen,PS_ 015,0.23,138,correlation <0.85 (training)
+BR-PVGen,PS_ 016,0.97,449,<3000 valid hours
+BR-PVGen,PS_ 021,0.99,414,<300 usable daylight hours in training or test
+BR-PVGen,PS_ 029,0.85,730,correlation <0.85 (training)
+BR-PVGen,PS_ 036,0.94,294,<300 usable daylight hours in training or test
+BR-PVGen,PS_ 037,0.97,332,<300 usable daylight hours in training or test
+BR-PVGen,PS_ 039,0.93,341,<300 usable daylight hours in training or test
+BR-PVGen,PS_ 040,0.87,180,<300 usable daylight hours in training or test
+BR-PVGen,PS_ 041,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 042,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 043,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 044,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 045,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 046,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 047,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 048,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 049,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 050,–,0,no data in training period; <3000 valid hours
+BR-PVGen,PS_ 051,–,0,no data in training period; <3000 valid hours

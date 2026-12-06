@@ -1,0 +1,4 @@
+Site,Systems,Reference,Recalibration,τ
+DKASC,5,previous-day NWP (live),persist 5%/28 d,0.3
+HKUST,33,NASA POWER (archive),persist 5%/28 d,0.95
+BR-PVGen,29,–,–,–

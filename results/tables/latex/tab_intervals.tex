@@ -1,0 +1,28 @@
+\begin{table*}[!t]
+\caption{Calibration and sharpness of the prediction intervals (RQ2): median over systems on the test periods. Upper block: coverage (PICP) and mean width (\% of nameplate) of the twin's intervals from recent errors, without and with adaptive conformal inference (ACI). Lower block, 80\% level: PICP, Winkler score and mean pinball loss (\% of nameplate; lower is better) of the twin and of quantile-regression baselines (LightGBM with quantile loss; split conformalized quantile regression, CQR; CQR with the same ACI update). CRPS of the twin's predictive distribution (19 quantiles of recent relative errors): 0.72, 2.79, 3.72\% of nameplate in Australia, Hong Kong and Brazil.}
+\label{tab:intervals}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccc}
+\toprule
+Nominal & Method & Australia (5) & Hong Kong (33) & Brazil (29) \\
+\midrule
+50\% & recent errors & 0.46 (1.4) & 0.45 (6.0) & 0.47 (7.2) \\
+50\% & ACI & 0.50 (1.6) & 0.50 (6.8) & 0.49 (7.7) \\
+70\% & recent errors & 0.65 (2.4) & 0.63 (10.0) & 0.67 (12.2) \\
+70\% & ACI & 0.70 (2.9) & 0.70 (11.9) & 0.69 (13.0) \\
+80\% & recent errors & 0.75 (3.4) & 0.73 (13.0) & 0.77 (15.8) \\
+80\% & ACI & 0.80 (4.5) & 0.80 (16.3) & 0.79 (16.8) \\
+90\% & recent errors & 0.85 (6.2) & 0.83 (18.0) & 0.87 (22.6) \\
+90\% & ACI & 0.90 (8.1) & 0.90 (25.9) & 0.89 (24.4) \\
+\midrule
+\multicolumn{5}{l}{\textit{80\% level: PICP / Winkler score / pinball loss}}\\
+80\% & Twin, ACI & 0.80 / 6.2 / 0.31 & 0.80 / 20.6 / 1.03 & 0.79 / 24.1 / 1.21 \\
+80\% & Twin, recent errors & 0.75 / 5.6 / 0.28 & 0.73 / 19.1 / 0.96 & 0.77 / 23.9 / 1.19 \\
+80\% & Quantile LightGBM & 0.54 / 6.7 / 0.34 & 0.56 / 20.5 / 1.03 & 0.44 / 38.8 / 1.94 \\
+80\% & CQR (split) & 0.82 / 6.1 / 0.31 & 0.77 / 18.4 / 0.92 & 0.71 / 33.5 / 1.67 \\
+80\% & CQR + ACI & 0.80 / 6.1 / 0.31 & 0.79 / 17.7 / 0.89 & 0.80 / 29.9 / 1.50 \\
+\bottomrule
+\end{tabular}
+\end{table*}

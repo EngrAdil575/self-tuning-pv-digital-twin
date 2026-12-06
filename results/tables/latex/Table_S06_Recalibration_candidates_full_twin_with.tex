@@ -1,0 +1,38 @@
+\begin{table}[!htbp]
+\caption{Recalibration candidates (full twin with self-tuning): median hourly nRMSE (\%) on the validation period (last eight weeks of the training year, faults injected there; used for the selection) and on the test period. Persist: rescaling starts after 5 days outside the band and stops after 5 days within half the band. $^\dagger$Selected (lowest mean validation error) for the live reference.}
+\label{tab:s6}
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{llllccccccccc}
+\toprule
+Site & Reference & Period & Candidate & None & $-15$\% & $+10$\% & Drift & Spikes & Frozen & Gaps & Soiling & Shading \\
+\midrule
+Australia & NWP (live) & validation & repair only & 7.20 & 8.34 & 7.32 & 7.18 & 7.27 & 7.71 & 8.43 & 7.40 & 9.55 \\
+Australia & NWP (live) & validation & plain 5\%/14 d & 7.46 & 7.26 & 7.67 & 7.43 & 7.51 & 7.81 & 8.54 & 7.47 & 9.47 \\
+Australia & NWP (live) & validation & persist 5\%/14 d & 7.34 & 7.27 & 7.50 & 7.35 & 7.40 & 7.73 & 8.44 & 7.38 & 9.41 \\
+Australia & NWP (live) & validation & persist 5\%/28 d$^\dagger$ & 7.22 & 7.20 & 7.50 & 7.23 & 7.31 & 7.68 & 8.30 & 7.16 & 9.32 \\
+\midrule
+Australia & NWP (live) & test & repair only & 2.35 & 3.40 & 3.31 & 2.84 & 2.65 & 3.59 & 4.34 & 2.87 & 8.36 \\
+Australia & NWP (live) & test & plain 5\%/14 d & 2.87 & 2.97 & 3.22 & 3.03 & 3.05 & 3.88 & 4.51 & 3.23 & 8.28 \\
+Australia & NWP (live) & test & persist 5\%/14 d & 2.76 & 3.09 & 3.18 & 2.97 & 2.95 & 3.80 & 4.45 & 3.35 & 8.31 \\
+Australia & NWP (live) & test & persist 5\%/28 d$^\dagger$ & 2.65 & 2.74 & 3.01 & 2.81 & 2.88 & 3.77 & 4.40 & 3.08 & 8.27 \\
+\midrule
+Australia & NASA POWER & validation & repair only & 3.38 & 4.45 & 4.08 & 3.38 & 3.47 & 3.73 & 4.01 & 3.39 & 6.52 \\
+Australia & NASA POWER & validation & plain 5\%/14 d & 3.44 & 3.97 & 3.85 & 3.42 & 3.50 & 3.77 & 4.08 & 3.57 & 6.67 \\
+Australia & NASA POWER & validation & persist 5\%/14 d & 3.38 & 4.43 & 3.84 & 3.38 & 3.47 & 3.72 & 4.01 & 3.43 & 6.70 \\
+Australia & NASA POWER & validation & persist 5\%/28 d & 3.38 & 4.24 & 4.10 & 3.38 & 3.47 & 3.73 & 4.01 & 3.40 & 6.62 \\
+\midrule
+Australia & NASA POWER & test & repair only & 1.58 & 3.00 & 2.69 & 2.17 & 2.03 & 2.55 & 3.02 & 2.27 & 7.77 \\
+Australia & NASA POWER & test & plain 5\%/14 d & 2.22 & 2.37 & 2.54 & 2.35 & 2.46 & 2.99 & 3.35 & 2.76 & 7.43 \\
+Australia & NASA POWER & test & persist 5\%/14 d & 2.10 & 2.47 & 2.59 & 2.38 & 2.35 & 2.91 & 3.29 & 2.79 & 7.42 \\
+Australia & NASA POWER & test & persist 5\%/28 d & 1.80 & 2.10 & 2.28 & 2.07 & 2.15 & 2.70 & 3.11 & 2.36 & 7.35 \\
+\midrule
+Hong Kong & NASA POWER & validation & repair only & 4.96 & 5.36 & 5.06 & 4.96 & 5.67 & 6.25 & 6.96 & 4.83 & 9.36 \\
+Hong Kong & NASA POWER & validation & plain 5\%/14 d & 7.68 & 8.19 & 7.80 & 7.72 & 8.05 & 8.26 & 8.81 & 7.58 & 10.19 \\
+Hong Kong & NASA POWER & validation & persist 5\%/14 d & 7.77 & 8.24 & 7.65 & 7.75 & 8.19 & 8.35 & 8.87 & 7.58 & 10.16 \\
+Hong Kong & NASA POWER & validation & persist 5\%/28 d$^\dagger$ & 4.82 & 5.05 & 5.00 & 4.79 & 5.64 & 6.25 & 6.95 & 4.80 & 8.30 \\
+\midrule
+Hong Kong & NASA POWER & test & repair only & 5.07 & 5.23 & 5.17 & 5.12 & 5.90 & 6.27 & 6.67 & 5.19 & 9.62 \\
+Hong Kong & NASA POWER & test & plain 5\%/14 d & 5.42 & 5.49 & 5.45 & 5.45 & 6.00 & 6.45 & 6.77 & 5.61 & 9.46 \\
+Hong Kong & NASA POWER & test & persist 5\%/14 d & 5.45 & 5.51 & 5.47 & 5.44 & 6.01 & 6.47 & 6.79 & 5.61 & 9.41 \\
+Hong Kong & NASA POWER & test & persist 5\%/28 d$^\dagger$ & 5.24 & 5.37 & 5.20 & 5.24 & 5.83 & 6.39 & 6.67 & 5.39 & 9.37 \\
+\bottomrule\end{tabular}\end{table}

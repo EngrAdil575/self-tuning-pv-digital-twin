@@ -1,0 +1,25 @@
+\begin{table}[!t]
+\caption{The twin without an on-site sensor. Twin driven only by online weather on the 38 systems where it exists, evaluated on measured power (median over systems; hourly nRMSE in \% of nameplate, daily and monthly nMAE in \% of the mean energy); static and with self-tuning started at the beginning of the test period.}
+\label{tab:sensorfree}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{3}{c}{Australia (5)} & \multicolumn{3}{c}{Hong Kong (33)} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Weather & Model & hourly & daily & monthly & hourly & daily & monthly \\
+\midrule
+NASA POWER & Physics + scale & 6.6 & 5.5 & 3.30 & 12.1 & 21.3 & 10.57 \\
+ & Physics + scale, self-tuned & 6.4 & 4.9 & 0.92 & 11.4 & 16.7 & 2.13 \\
+ & Local hybrid & 6.3 & 4.4 & 2.31 & 11.2 & 17.3 & 7.71 \\
+ & Local hybrid, self-tuned & 6.2 & 4.5 & 0.68 & 11.2 & 16.0 & 1.75 \\
+\midrule
+Open-Meteo & Physics + scale & 9.1 & 11.2 & 8.56 & 14.4 & 25.9 & 13.73 \\
+ & Physics + scale, self-tuned & 7.9 & 5.9 & 0.86 & 13.4 & 21.0 & 3.28 \\
+ & Local hybrid & 7.7 & 5.2 & 2.15 & 14.3 & 21.2 & 9.80 \\
+ & Local hybrid, self-tuned & 7.6 & 5.7 & 0.82 & 13.8 & 20.1 & 2.48 \\
+\bottomrule
+\end{tabular}}
+\end{table}

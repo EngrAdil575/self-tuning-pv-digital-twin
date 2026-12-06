@@ -1,0 +1,20 @@
+\begin{table*}[!t]
+\caption{Scope of closely related studies. \checkmark: main focus; $\circ$: partly addressed; --: outside the study's scope.}
+\label{tab:related}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{l>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{1.9cm}ccccccc}
+\toprule
+Study & Evaluation data & Horizon & \makecell{Without\\on-site sensor} & \makecell{New site,\\little data} & \makecell{Fore-\\casting} & \makecell{Prediction\\intervals} & \makecell{Sensor faults\\and noise} & \makecell{Self-\\tuning} & \makecell{Several\\climates} \\
+\midrule
+Van Gompel \textit{et al.}~\cite{vangompel2022} & simulated PV system, satellite weather & now (diagnosis) & \checkmark & -- & -- & -- & -- & -- & -- \\
+Song \textit{et al.}~\cite{song2025} & 3 DKASC arrays & 5 min & -- & -- & \checkmark & \checkmark & -- & -- & -- \\
+Bak \textit{et al.}~\cite{bak2025} & large multi-continent datasets & ahead (forecast) & -- & \checkmark & \checkmark & -- & -- & -- & \checkmark \\
+PhysTrans~\cite{wan2026} & global datasets, satellite images & ahead (forecast) & \checkmark & \checkmark & \checkmark & -- & -- & -- & \checkmark \\
+G\"une\c{s}er and G\"ultekin~\cite{guneser2027} & rooftop PV & now (monitoring) & $\circ$ & -- & -- & -- & \checkmark & -- & -- \\
+This work & 67 systems, 3 sites/climates; NWP at 1 site & now, 1--24 h & \checkmark & \checkmark & $\circ$ & \checkmark & \checkmark & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular}}
+\end{table*}

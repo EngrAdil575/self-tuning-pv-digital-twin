@@ -1,0 +1,7 @@
+Study,Evaluation data,Horizon,Without on-site sensor,"New site, little data",Fore- casting,Prediction intervals,Sensor faults and noise,Self- tuning,Several climates
+Van Gompel et al.,"simulated PV system, satellite weather",now (diagnosis),,–,–,–,–,–,–
+Song et al.,3 DKASC arrays,5 min,–,–,,,–,–,–
+Bak et al.,large multi-continent datasets,ahead (forecast),–,,,–,–,–,
+PhysTrans,"global datasets, satellite images",ahead (forecast),,,,–,–,–,
+"G\""uneser and G\""ultekin",rooftop PV,now (monitoring),°,–,–,–,,–,–
+This work,"67 systems, 3 sites/climates; NWP at 1 site","now, 1–24 h",,,°,,,,

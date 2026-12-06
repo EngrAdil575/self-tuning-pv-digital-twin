@@ -1,0 +1,9 @@
+Weather,Model,Australia (5) hourly,Australia (5) daily,Australia (5) monthly,Hong Kong (33) hourly,Hong Kong (33) daily,Hong Kong (33) monthly
+NASA POWER,Physics + scale,6.6,5.5,3.30,12.1,21.3,10.57
+,"Physics + scale, self-tuned",6.4,4.9,0.92,11.4,16.7,2.13
+,Local hybrid,6.3,4.4,2.31,11.2,17.3,7.71
+,"Local hybrid, self-tuned",6.2,4.5,0.68,11.2,16.0,1.75
+Open-Meteo,Physics + scale,9.1,11.2,8.56,14.4,25.9,13.73
+,"Physics + scale, self-tuned",7.9,5.9,0.86,13.4,21.0,3.28
+,Local hybrid,7.7,5.2,2.15,14.3,21.2,9.80
+,"Local hybrid, self-tuned",7.6,5.7,0.82,13.8,20.1,2.48
